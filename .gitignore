@@ -1,0 +1,31 @@
+# Banco de dados
+*.db
+*.db-shm
+*.db-wal
+
+# Excel
+*.xlsx
+*.xls
+
+# Logs
+logs/
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
